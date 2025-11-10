@@ -1,0 +1,70 @@
+C:\Users\7Moon\Desktop\Eduvos\C#\Project Q1\Project Q1\bin\Debug\net8.0\Project Q1.exe
+C:\Users\7Moon\Desktop\Eduvos\C#\Project Q1\Project Q1\bin\Debug\net8.0\Project Q1.deps.json
+C:\Users\7Moon\Desktop\Eduvos\C#\Project Q1\Project Q1\bin\Debug\net8.0\Project Q1.runtimeconfig.json
+C:\Users\7Moon\Desktop\Eduvos\C#\Project Q1\Project Q1\bin\Debug\net8.0\Project Q1.dll
+C:\Users\7Moon\Desktop\Eduvos\C#\Project Q1\Project Q1\bin\Debug\net8.0\Project Q1.pdb
+C:\Users\7Moon\Desktop\Eduvos\C#\Project Q1\Project Q1\obj\Debug\net8.0\Project Q1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\7Moon\Desktop\Eduvos\C#\Project Q1\Project Q1\obj\Debug\net8.0\Project Q1.AssemblyInfoInputs.cache
+C:\Users\7Moon\Desktop\Eduvos\C#\Project Q1\Project Q1\obj\Debug\net8.0\Project Q1.AssemblyInfo.cs
+C:\Users\7Moon\Desktop\Eduvos\C#\Project Q1\Project Q1\obj\Debug\net8.0\Project Q1.csproj.CoreCompileInputs.cache
+C:\Users\7Moon\Desktop\Eduvos\C#\Project Q1\Project Q1\obj\Debug\net8.0\Project Q1.dll
+C:\Users\7Moon\Desktop\Eduvos\C#\Project Q1\Project Q1\obj\Debug\net8.0\refint\Project Q1.dll
+C:\Users\7Moon\Desktop\Eduvos\C#\Project Q1\Project Q1\obj\Debug\net8.0\Project Q1.pdb
+C:\Users\7Moon\Desktop\Eduvos\C#\Project Q1\Project Q1\obj\Debug\net8.0\Project Q1.genruntimeconfig.cache
+C:\Users\7Moon\Desktop\Eduvos\C#\Project Q1\Project Q1\obj\Debug\net8.0\ref\Project Q1.dll
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project\Project Q1\Project Q1\obj\Debug\net8.0\Project Q1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project\Project Q1\Project Q1\obj\Debug\net8.0\Project Q1.AssemblyInfoInputs.cache
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project\Project Q1\Project Q1\obj\Debug\net8.0\Project Q1.AssemblyInfo.cs
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project\Project Q1\Project Q1\obj\Debug\net8.0\Project Q1.csproj.CoreCompileInputs.cache
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project\Project Q1\Project Q1\obj\Debug\net8.0\Project Q1.dll
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project\Project Q1\Project Q1\obj\Debug\net8.0\refint\Project Q1.dll
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project\Project Q1\Project Q1\obj\Debug\net8.0\Project Q1.pdb
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project\Project Q1\Project Q1\bin\Debug\net8.0\Project Q1.exe
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project\Project Q1\Project Q1\bin\Debug\net8.0\Project Q1.deps.json
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project\Project Q1\Project Q1\bin\Debug\net8.0\Project Q1.runtimeconfig.json
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project\Project Q1\Project Q1\bin\Debug\net8.0\Project Q1.dll
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project\Project Q1\Project Q1\bin\Debug\net8.0\Project Q1.pdb
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project\Project Q1\Project Q1\obj\Debug\net8.0\Project Q1.genruntimeconfig.cache
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project\Project Q1\Project Q1\obj\Debug\net8.0\ref\Project Q1.dll
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q1\Project Q1\bin\Debug\net8.0\Project Q1.exe
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q1\Project Q1\bin\Debug\net8.0\Project Q1.deps.json
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q1\Project Q1\bin\Debug\net8.0\Project Q1.runtimeconfig.json
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q1\Project Q1\bin\Debug\net8.0\Project Q1.dll
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q1\Project Q1\bin\Debug\net8.0\Project Q1.pdb
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q1\Project Q1\obj\Debug\net8.0\Project Q1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q1\Project Q1\obj\Debug\net8.0\Project Q1.AssemblyInfoInputs.cache
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q1\Project Q1\obj\Debug\net8.0\Project Q1.AssemblyInfo.cs
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q1\Project Q1\obj\Debug\net8.0\Project Q1.csproj.CoreCompileInputs.cache
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q1\Project Q1\obj\Debug\net8.0\Project Q1.dll
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q1\Project Q1\obj\Debug\net8.0\refint\Project Q1.dll
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q1\Project Q1\obj\Debug\net8.0\Project Q1.pdb
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q1\Project Q1\obj\Debug\net8.0\Project Q1.genruntimeconfig.cache
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q1\Project Q1\obj\Debug\net8.0\ref\Project Q1.dll
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q2\Project Q1\bin\Debug\net8.0\Project Q1.exe
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q2\Project Q1\bin\Debug\net8.0\Project Q1.deps.json
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q2\Project Q1\bin\Debug\net8.0\Project Q1.runtimeconfig.json
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q2\Project Q1\bin\Debug\net8.0\Project Q1.dll
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q2\Project Q1\bin\Debug\net8.0\Project Q1.pdb
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q2\Project Q1\obj\Debug\net8.0\Project Q1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q2\Project Q1\obj\Debug\net8.0\Project Q1.AssemblyInfoInputs.cache
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q2\Project Q1\obj\Debug\net8.0\Project Q1.AssemblyInfo.cs
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q2\Project Q1\obj\Debug\net8.0\Project Q1.csproj.CoreCompileInputs.cache
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q2\Project Q1\obj\Debug\net8.0\Project Q1.dll
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q2\Project Q1\obj\Debug\net8.0\refint\Project Q1.dll
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q2\Project Q1\obj\Debug\net8.0\Project Q1.pdb
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q2\Project Q1\obj\Debug\net8.0\Project Q1.genruntimeconfig.cache
+C:\Users\7Moon\Desktop\Eduvos\Year 2\Currents modules\ITPCA\Block 2\Project V2\Project Q2\Project Q1\obj\Debug\net8.0\ref\Project Q1.dll
+C:\Users\7Moon\Desktop\Code\Old projects\ITPCA\Block 2\Project V2\Project Q2\Project Q1\bin\Debug\net8.0\Project Q1.exe
+C:\Users\7Moon\Desktop\Code\Old projects\ITPCA\Block 2\Project V2\Project Q2\Project Q1\bin\Debug\net8.0\Project Q1.deps.json
+C:\Users\7Moon\Desktop\Code\Old projects\ITPCA\Block 2\Project V2\Project Q2\Project Q1\bin\Debug\net8.0\Project Q1.runtimeconfig.json
+C:\Users\7Moon\Desktop\Code\Old projects\ITPCA\Block 2\Project V2\Project Q2\Project Q1\bin\Debug\net8.0\Project Q1.dll
+C:\Users\7Moon\Desktop\Code\Old projects\ITPCA\Block 2\Project V2\Project Q2\Project Q1\bin\Debug\net8.0\Project Q1.pdb
+C:\Users\7Moon\Desktop\Code\Old projects\ITPCA\Block 2\Project V2\Project Q2\Project Q1\obj\Debug\net8.0\Project Q1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\7Moon\Desktop\Code\Old projects\ITPCA\Block 2\Project V2\Project Q2\Project Q1\obj\Debug\net8.0\Project Q1.AssemblyInfoInputs.cache
+C:\Users\7Moon\Desktop\Code\Old projects\ITPCA\Block 2\Project V2\Project Q2\Project Q1\obj\Debug\net8.0\Project Q1.AssemblyInfo.cs
+C:\Users\7Moon\Desktop\Code\Old projects\ITPCA\Block 2\Project V2\Project Q2\Project Q1\obj\Debug\net8.0\Project Q1.csproj.CoreCompileInputs.cache
+C:\Users\7Moon\Desktop\Code\Old projects\ITPCA\Block 2\Project V2\Project Q2\Project Q1\obj\Debug\net8.0\Project Q1.dll
+C:\Users\7Moon\Desktop\Code\Old projects\ITPCA\Block 2\Project V2\Project Q2\Project Q1\obj\Debug\net8.0\refint\Project Q1.dll
+C:\Users\7Moon\Desktop\Code\Old projects\ITPCA\Block 2\Project V2\Project Q2\Project Q1\obj\Debug\net8.0\Project Q1.pdb
+C:\Users\7Moon\Desktop\Code\Old projects\ITPCA\Block 2\Project V2\Project Q2\Project Q1\obj\Debug\net8.0\Project Q1.genruntimeconfig.cache
+C:\Users\7Moon\Desktop\Code\Old projects\ITPCA\Block 2\Project V2\Project Q2\Project Q1\obj\Debug\net8.0\ref\Project Q1.dll
